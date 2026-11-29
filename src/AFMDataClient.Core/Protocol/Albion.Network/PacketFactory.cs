@@ -16,6 +16,7 @@ internal static class PacketFactory
             [typeof(AlbionDataAvalonia.Network.Requests.JoinRequest)] = p => new AlbionDataAvalonia.Network.Requests.JoinRequest(p),
             [typeof(AlbionDataAvalonia.Network.Events.AttachItemContainerEvent)] = p => new AlbionDataAvalonia.Network.Events.AttachItemContainerEvent(p),
             [typeof(AlbionDataAvalonia.Network.Events.BoostFarmableEvent)] = p => new AlbionDataAvalonia.Network.Events.BoostFarmableEvent(p),
+            [typeof(AlbionDataAvalonia.Network.Events.CharacterEquipmentChangedEvent)] = p => new AlbionDataAvalonia.Network.Events.CharacterEquipmentChangedEvent(p),
             [typeof(AlbionDataAvalonia.Network.Events.CraftingFocusUpdateEvent)] = p => new AlbionDataAvalonia.Network.Events.CraftingFocusUpdateEvent(p),
             [typeof(AlbionDataAvalonia.Network.Events.DebugEventProbeEvent)] = p => new AlbionDataAvalonia.Network.Events.DebugEventProbeEvent(p),
             [typeof(AlbionDataAvalonia.Network.Events.DetachItemContainerEvent)] = p => new AlbionDataAvalonia.Network.Events.DetachItemContainerEvent(p),
