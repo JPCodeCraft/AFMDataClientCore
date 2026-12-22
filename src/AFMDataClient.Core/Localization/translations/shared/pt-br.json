@@ -34,6 +34,7 @@
     "unknown": "Desconhecida"
   },
   "place": {
+    "blackMarket": "Mercado Negro",
     "dungeon": "Masmorra",
     "staticDungeon": "Masmorra estática",
     "corruptedDungeon": "Masmorra Corrompida",

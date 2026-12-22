@@ -34,6 +34,7 @@
     "unknown": "Unknown"
   },
   "place": {
+    "blackMarket": "Black Market",
     "dungeon": "Dungeon",
     "staticDungeon": "Static dungeon",
     "corruptedDungeon": "Corrupted dungeon",

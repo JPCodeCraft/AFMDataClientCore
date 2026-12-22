@@ -31,6 +31,7 @@ public static class CommonTexts
     /// <summary>A run's place: the areas that have no name of their own, such as a dungeon, or a zone's name.</summary>
     public static string Place(this TextCatalog texts, string name) => texts.Language.Code == AppLanguages.English.Code ? name : name switch
     {
+        "Black Market" => texts.Get("shared.place.blackMarket"),
         "Dungeon" => texts.Get("shared.place.dungeon"),
         "Static dungeon" => texts.Get("shared.place.staticDungeon"),
         "Corrupted dungeon" or "Corrupted Dungeon" => texts.Get("shared.place.corruptedDungeon"),
