@@ -1,0 +1,81 @@
+{
+  "listSeparator": ", ",
+  "actions": {
+    "cancel": "İptal",
+    "clear": "Temizle",
+    "copy": "Kopyala",
+    "delete": "Sil",
+    "ok": "Tamam"
+  },
+  "language": {
+    "title": "Dil",
+    "change": "Dili değiştir",
+    "noteTitle": "Uygulamanın dili artık {language}",
+    "noteText": "Başka bir dil mi istiyorsun? Şuradan değiştir: {settings}."
+  },
+  "itemNames": {
+    "title": "Eşya adları",
+    "hint": "Moblar ve yetenekler de bu dilde gösterilir.",
+    "sameAsApp": "Uygulamayla aynı"
+  },
+  "lootValue": {
+    "title": "Loot değeri",
+    "blackMarket": "Karaborsa EMV",
+    "royal": "Kraliyet EMV",
+    "blackMarketHint": "Eşyanın Karaborsa EMV'si varsa loot için o kullanılır, yoksa Kraliyet EMV'si kullanılır.",
+    "royalHint": "Loot için Kraliyet EMV'si kullanılır; oyundaki sandıklar da bu değeri gösterir. Bu değeri olmayan eşyalarda Karaborsa EMV'si kullanılır.",
+    "switchHint": "Değiştirdiğinde, bu güncellemeden beri alınan loot da toplamlarla birlikte güncellenir. Daha eski lootun değeri aynı kalır."
+  },
+  "server": {
+    "americas": "Amerika",
+    "asia": "Asya",
+    "europe": "Avrupa"
+  },
+  "quality": {
+    "normal": "Normal",
+    "good": "İyi",
+    "outstanding": "Seçkin",
+    "excellent": "Harika",
+    "masterpiece": "Başyapıt",
+    "unknown": "Bilinmiyor"
+  },
+  "place": {
+    "blackMarket": "Karaborsa",
+    "dungeon": "Zindan",
+    "staticDungeon": "Sabit zindan",
+    "corruptedDungeon": "Yozlaşmış zindan",
+    "mistsDungeon": "Sisli Diyar zindanı",
+    "abyssalDepths": "Abis Derinlikleri",
+    "ancientLands": "Kadim Topraklar",
+    "mists": "Sisli Diyar",
+    "hellgate": "Cehennem Geçidi",
+    "expedition": "Keşif Seferi",
+    "arena": "Arena",
+    "island": "Ada",
+    "hideout": "Sığınak",
+    "unknown": "Bilinmeyen harita",
+    "unknownPlace": "Bilinmiyor"
+  },
+  "time": {
+    "daysHours": "{days}g {hours}sa",
+    "hoursMinutes": "{hours}sa {minutes}dk",
+    "minutesSeconds": "{minutes}dk {seconds}sn",
+    "minutes": "{minutes}dk",
+    "seconds": "{seconds}sn",
+    "underMinute": "<1dk",
+    "perHour": "{amount} / sa",
+    "today": "Bugün {time}",
+    "yesterday": "Dün {time}"
+  },
+  "portfolio": {
+    "entitlement": "Portföy için AFM Başyapıt aboneliği gerekir.",
+    "limit": "Bu seçim {count} Portföy pozisyonunu güncelleyecek. En fazla {max} eşya/sunucu/kalite grubu seç.",
+    "signIn": "Takasları Portföye eklemeden önce AFM'ye giriş yap.",
+    "loadFailed": "Portföy pozisyonları yüklenemedi.",
+    "noServer": "Bazı takaslar bir AFM sunucusuyla eşleştirilemedi.",
+    "saveFailed": "Portföye kaydedilemedi: {item}.",
+    "accountChanged": "AFM hesabın değişti. Giriş yaptıktan sonra işlemi tekrar dene.",
+    "sessionExpired": "AFM girişinin süresi doldu. Takasları Portföye eklemeden önce tekrar giriş yap.",
+    "requestFailed": "Portföye yükleme başarısız ({status}): {details}"
+  }
+}

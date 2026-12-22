@@ -1,0 +1,81 @@
+{
+  "listSeparator": ", ",
+  "actions": {
+    "cancel": "Annuler",
+    "clear": "Effacer",
+    "copy": "Copier",
+    "delete": "Supprimer",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "Langue",
+    "change": "Changer de langue",
+    "noteTitle": "L’app est maintenant en {language}",
+    "noteText": "Vous préférez une autre langue ? Changez-la dans {settings}."
+  },
+  "itemNames": {
+    "title": "Noms des objets",
+    "hint": "Les mobs et les sorts utilisent aussi cette langue.",
+    "sameAsApp": "Comme l’app"
+  },
+  "lootValue": {
+    "title": "Valeur du loot",
+    "blackMarket": "EMV Marché Noir",
+    "royal": "EMV royale",
+    "blackMarketHint": "Le loot utilise l’EMV Marché Noir si l’objet en a une, sinon l’EMV royale.",
+    "royalHint": "Le loot utilise l’EMV royale, la valeur affichée par les coffres du jeu. Les objets qui n’en ont pas utilisent l’EMV Marché Noir.",
+    "switchHint": "Le changement s’applique aussi au loot ramassé depuis cette mise à jour, totaux compris. Le loot plus ancien garde sa valeur."
+  },
+  "server": {
+    "americas": "Americas",
+    "asia": "Asia",
+    "europe": "Europe"
+  },
+  "quality": {
+    "normal": "Normale",
+    "good": "Acceptable",
+    "outstanding": "Admirable",
+    "excellent": "Formidable",
+    "masterpiece": "Exceptionnelle",
+    "unknown": "Inconnue"
+  },
+  "place": {
+    "blackMarket": "Marché Noir",
+    "dungeon": "Donjon",
+    "staticDungeon": "Donjon statique",
+    "corruptedDungeon": "Donjon corrompu",
+    "mistsDungeon": "Donjon des Brumes",
+    "abyssalDepths": "Abyssal Depths",
+    "ancientLands": "Terres Ancestrales",
+    "mists": "Brumes",
+    "hellgate": "Hellgate",
+    "expedition": "Expédition",
+    "arena": "Arène",
+    "island": "Île",
+    "hideout": "Repaire",
+    "unknown": "Carte inconnue",
+    "unknownPlace": "Inconnu"
+  },
+  "time": {
+    "daysHours": "{days}j {hours}h",
+    "hoursMinutes": "{hours}h {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}s",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}s",
+    "underMinute": "<1m",
+    "perHour": "{amount} / h",
+    "today": "Aujourd’hui {time}",
+    "yesterday": "Hier {time}"
+  },
+  "portfolio": {
+    "entitlement": "Le Portfolio est réservé à l’offre Exceptionnelle d’AFM.",
+    "limit": "La sélection modifierait {count} positions du Portfolio. Sélectionnez au maximum {max} groupes objet/serveur/qualité.",
+    "signIn": "Connectez-vous à AFM avant d’ajouter des échanges au Portfolio.",
+    "loadFailed": "Impossible de charger les positions du Portfolio.",
+    "noServer": "Certains échanges n’ont pas pu être associés à un serveur AFM.",
+    "saveFailed": "Impossible d’enregistrer {item} dans le Portfolio.",
+    "accountChanged": "Votre compte AFM a changé. Connectez-vous puis réessayez.",
+    "sessionExpired": "Votre session AFM a expiré. Reconnectez-vous avant d’ajouter des échanges au Portfolio.",
+    "requestFailed": "L’envoi au Portfolio a échoué avec {status} : {details}"
+  }
+}
