@@ -82,11 +82,14 @@ public class LocalizationTests
 
     // Saved sessions and trades keep the English names, so a renamed text must not leave one without its key.
     [Fact]
-    public void Shared_words_and_times_have_texts_in_English()
+    public void Shared_words_and_times_have_texts()
     {
         var texts = TextCatalog.Load("en", typeof(LocalizationTests).Assembly);
-        string[] names = ["Dungeon", "Static dungeon", "Corrupted dungeon", "Mists dungeon", "Abyssal Depths", "Ancient Lands", "Unknown map", "Thetford"];
-        Assert.Equal(names, names.Select(name => texts.Place(name)));
+        string[] places = ["Dungeon", "Static dungeon", "Corrupted Dungeon", "Mists", "Mists dungeon", "Abyssal Depths", "Ancient Lands", "Hellgate", "Expedition", "Arena", "Island", "Hideout", "Unknown map", "Unknown"];
+        var portuguese = TextCatalog.Load("pt-br", typeof(LocalizationTests).Assembly);
+        Assert.Equal(places, places.Select(name => texts.Place(name)));
+        Assert.DoesNotContain(places.Select(name => portuguese.Place(name)), text => text.StartsWith("shared.", StringComparison.Ordinal));
+        Assert.Equal("Thetford", portuguese.Place("Thetford"));
         Assert.Equal(["Americas", "Asia", "Europe"], new[] { "Americas", "Asia", "Europe" }.Select(name => texts.Server(name)));
         Assert.Equal(ItemQuality.OptionsWithUnknown.Select(option => option.Name), ItemQuality.OptionsWithUnknown.Select(option => texts.Quality(option.Index)));
         Assert.Equal(["2d 5h", "5h 22m", "12m 5s", "45s"],

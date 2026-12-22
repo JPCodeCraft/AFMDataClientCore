@@ -40,7 +40,14 @@
     "mistsDungeon": "Mists dungeon",
     "abyssalDepths": "Abyssal Depths",
     "ancientLands": "Ancient Lands",
-    "unknown": "Unknown map"
+    "mists": "Mists",
+    "hellgate": "Hellgate",
+    "expedition": "Expedition",
+    "arena": "Arena",
+    "island": "Island",
+    "hideout": "Hideout",
+    "unknown": "Unknown map",
+    "unknownPlace": "Unknown"
   },
   "time": {
     "daysHours": "{days}d {hours}h",

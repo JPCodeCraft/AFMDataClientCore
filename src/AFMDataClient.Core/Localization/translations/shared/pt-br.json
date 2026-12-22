@@ -40,7 +40,14 @@
     "mistsDungeon": "Masmorra das Brumas",
     "abyssalDepths": "Profundezas Abissais",
     "ancientLands": "Terras Ancestrais",
-    "unknown": "Mapa desconhecido"
+    "mists": "Brumas",
+    "hellgate": "Hellgate",
+    "expedition": "Expedição",
+    "arena": "Arena",
+    "island": "Ilha",
+    "hideout": "Esconderijo",
+    "unknown": "Mapa desconhecido",
+    "unknownPlace": "Desconhecido"
   },
   "time": {
     "daysHours": "{days}d {hours}h",

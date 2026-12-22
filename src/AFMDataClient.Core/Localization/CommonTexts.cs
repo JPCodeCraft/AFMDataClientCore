@@ -28,16 +28,23 @@ public static class CommonTexts
         _ => texts.Get("shared.quality.unknown")
     };
 
-    /// <summary>A run's place: the kinds of dungeon that have no name of their own, or a zone's name.</summary>
-    public static string Place(this TextCatalog texts, string name) => name switch
+    /// <summary>A run's place: the areas that have no name of their own, such as a dungeon, or a zone's name.</summary>
+    public static string Place(this TextCatalog texts, string name) => texts.Language.Code == AppLanguages.English.Code ? name : name switch
     {
         "Dungeon" => texts.Get("shared.place.dungeon"),
         "Static dungeon" => texts.Get("shared.place.staticDungeon"),
-        "Corrupted dungeon" => texts.Get("shared.place.corruptedDungeon"),
-        "Mists dungeon" => texts.Get("shared.place.mistsDungeon"),
+        "Corrupted dungeon" or "Corrupted Dungeon" => texts.Get("shared.place.corruptedDungeon"),
+        "Mists" => texts.Get("shared.place.mists"),
+        "Mists dungeon" or "Mists Dungeon" => texts.Get("shared.place.mistsDungeon"),
         "Abyssal Depths" => texts.Get("shared.place.abyssalDepths"),
         "Ancient Lands" => texts.Get("shared.place.ancientLands"),
+        "Hellgate" => texts.Get("shared.place.hellgate"),
+        "Expedition" => texts.Get("shared.place.expedition"),
+        "Arena" => texts.Get("shared.place.arena"),
+        "Island" => texts.Get("shared.place.island"),
+        "Hideout" => texts.Get("shared.place.hideout"),
         "Unknown map" => texts.Get("shared.place.unknown"),
+        "Unknown" => texts.Get("shared.place.unknownPlace"),
         _ => name
     };
 
