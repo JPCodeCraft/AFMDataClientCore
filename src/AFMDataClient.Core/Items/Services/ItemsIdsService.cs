@@ -1,3 +1,4 @@
+using AFMDataClient.Core.Localization;
 using AlbionDataAvalonia.ReferenceData;
 using Serilog;
 using System;
@@ -34,10 +35,12 @@ namespace AlbionDataAvalonia.Items.Services
             try
             {
                 Log.Information("Initializing ItemsIds service...");
-                var (mappings, names, ids) = await ReferenceDataLoader.Shared.LoadAsync(JsonUrl, ParseItems);
+                var gameNames = GameNames.Current;
+                var (mappings, names, ids, localizedNames) = await ReferenceDataLoader.Shared.LoadAsync(JsonUrl, json => ParseItems(json, gameNames.Language));
                 itemMappings = mappings;
                 itemNamesByUniqueName = names;
                 itemIdsByUniqueName = ids;
+                gameNames.SetItems(localizedNames);
                 Log.Information("ItemsIds service initialized.");
             }
             catch (Exception e)
@@ -46,13 +49,15 @@ namespace AlbionDataAvalonia.Items.Services
             }
         }
 
-        private static (Dictionary<int, ItemIdEntry>, Dictionary<string, string>, Dictionary<string, int>) ParseItems(string json)
+        private static (Dictionary<int, ItemIdEntry>, Dictionary<string, string>, Dictionary<string, int>, Dictionary<string, string>) ParseItems(string json, AppLanguage language)
         {
             var items = JsonSerializer.Deserialize<List<ItemJsonEntry>>(json)
                 ?? throw new InvalidDataException("Item data is null.");
             var mappings = new Dictionary<int, ItemIdEntry>();
             var names = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
             var ids = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+            // Names in the language on screen, only where they differ from the English ones.
+            var localizedNames = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
             foreach (var item in items)
             {
                 if (!int.TryParse(item.Index, out var id) || string.IsNullOrWhiteSpace(item.UniqueName))
@@ -70,12 +75,17 @@ namespace AlbionDataAvalonia.Items.Services
                 mappings.Add(id, new ItemIdEntry { UniqueName = item.UniqueName, UsName = resolvedUsName });
                 names[item.UniqueName] = resolvedUsName;
                 ids.TryAdd(item.UniqueName, id);
+                if (item.LocalizedNames?.GetValueOrDefault(language.GameLanguageId) is { } localizedName
+                    && !string.IsNullOrWhiteSpace(localizedName) && localizedName != usName)
+                {
+                    localizedNames[item.UniqueName] = ItemNameFormatter.FormatUsName(item.UniqueName, localizedName);
+                }
             }
             if (mappings.Count == 0)
             {
                 throw new InvalidDataException("Item data contains no item mappings.");
             }
-            return (mappings, names, ids);
+            return (mappings, names, ids, localizedNames);
         }
 
         public (string UniqueName, string UsName) GetItemById(int itemId)

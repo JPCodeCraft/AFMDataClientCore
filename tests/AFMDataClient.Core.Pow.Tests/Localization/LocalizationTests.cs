@@ -75,6 +75,34 @@ public class LocalizationTests
     }
 
     [Fact]
+    public void Game_names_are_found_in_the_chosen_language_and_fall_back_to_english()
+    {
+        var names = new GameNames(AppLanguages.Find("pt-br")!);
+        names.SetItems(new Dictionary<string, string> { ["T4_POTION_HEAL"] = "Poção de Cura [4.0]", ["T4_2H_BOW"] = "Arco do Adepto [4.0]" });
+        names.SetMobs(new Dictionary<string, string> { ["Bear"] = "Urso" });
+
+        Assert.Equal("Arco do Adepto [4.0]", names.Item("T4_2H_BOW", "Adept's Bow [4.0]"));
+        Assert.Equal("Adept's Soul [4.0]", names.Item("T4_SOUL", "Adept's Soul [4.0]"));
+        Assert.Equal("Unknown item", names.Item(null, "Unknown item"));
+        Assert.Equal("Urso", names.Mob("Bear"));
+        Assert.Equal("Boar", names.Mob("Boar"));
+        // Players type without accents.
+        Assert.Equal(["T4_POTION_HEAL"], names.FindItems("pocao"));
+        Assert.Equal(["Bear"], names.FindMobs("URSO"));
+        Assert.Empty(names.FindItems(" "));
+    }
+
+    [Theory]
+    [InlineData("", "pt-br", "pt-br")]
+    [InlineData("en", "pt-br", "en")]
+    [InlineData("unknown", "de", "de")]
+    public void Item_names_follow_the_app_until_another_language_is_chosen(string choice, string app, string expected)
+    {
+        Assert.Equal(expected, GameNames.Use(choice, AppLanguages.Find(app)!).Language.Code);
+        GameNames.Use("", AppLanguages.English);
+    }
+
+    [Fact]
     public void Shared_texts_are_not_broken() => Assert.Empty(TextProblems.InTranslations(TextProblems.SourceFolder("../../../src/AFMDataClient.Core")));
 
     private static string Format(string message, params (string Name, object? Value)[] arguments) =>

@@ -12,6 +12,11 @@
     "noteTitle": "The app is now in {language}",
     "noteText": "Prefer another language? Change it in {settings}."
   },
+  "itemNames": {
+    "title": "Item names",
+    "hint": "Mobs and spells use this language too.",
+    "sameAsApp": "Same as the app"
+  },
   "lootValue": {
     "title": "Loot value",
     "blackMarket": "Black Market EMV",
