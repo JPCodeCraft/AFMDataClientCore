@@ -85,6 +85,6 @@ public static partial class TextProblems
     }
 
     // {l:T settings.title} in XAML and AppText.Get("settings.title") in code. A key put together in code isn't checked.
-    [GeneratedRegex("""(?:\{l:T\s+|AppText\.Get\(\s*")(?<key>[A-Za-z][\w.]*\w)["\s}]""")]
+    [GeneratedRegex("""(?:\{l:T\s+|AppText\.(?:Get|Phrase)\(\s*")(?<key>[A-Za-z][\w.]*\w)["\s}]""")]
     private static partial Regex UsedKey();
 }
