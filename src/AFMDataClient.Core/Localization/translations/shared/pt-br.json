@@ -62,14 +62,14 @@
     "yesterday": "Ontem {time}"
   },
   "portfolio": {
-    "entitlement": "O Portfolio exige a assinatura Masterpiece do AFM.",
-    "limit": "A seleção mudaria {count} posições do Portfolio. Selecione no máximo {max} grupos de item/servidor/qualidade.",
-    "signIn": "Entre no AFM antes de adicionar negociações ao Portfolio.",
-    "loadFailed": "Não foi possível carregar as posições do Portfolio.",
+    "entitlement": "O Portfólio exige a assinatura Obra-prima do AFM.",
+    "limit": "A seleção mudaria {count} posições do Portfólio. Selecione no máximo {max} grupos de item/servidor/qualidade.",
+    "signIn": "Entre no AFM antes de adicionar negociações ao Portfólio.",
+    "loadFailed": "Não foi possível carregar as posições do Portfólio.",
     "noServer": "Não foi possível ligar algumas negociações a um servidor do AFM.",
-    "saveFailed": "Não foi possível salvar {item} no Portfolio.",
+    "saveFailed": "Não foi possível salvar {item} no Portfólio.",
     "accountChanged": "Sua conta do AFM mudou. Entre e tente de novo.",
-    "sessionExpired": "Sua sessão do AFM expirou. Entre de novo antes de adicionar negociações ao Portfolio.",
-    "requestFailed": "O envio ao Portfolio falhou com {status}: {details}"
+    "sessionExpired": "Sua sessão do AFM expirou. Entre de novo antes de adicionar negociações ao Portfólio.",
+    "requestFailed": "O envio ao Portfólio falhou com {status}: {details}"
   }
 }
