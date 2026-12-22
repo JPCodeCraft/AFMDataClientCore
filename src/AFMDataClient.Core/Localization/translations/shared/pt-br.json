@@ -10,7 +10,7 @@
     "title": "Idioma",
     "change": "Trocar idioma",
     "noteTitle": "O app agora está em {language}",
-    "noteText": "Prefere outro idioma? Troque nas Configurações."
+    "noteText": "Prefere outro idioma? Troque em {settings}."
   },
   "lootValue": {
     "title": "Valor do loot",
