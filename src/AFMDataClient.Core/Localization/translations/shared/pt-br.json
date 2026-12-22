@@ -8,6 +8,7 @@
   },
   "language": {
     "title": "Idioma",
+    "change": "Trocar idioma",
     "noteTitle": "O app agora está em {language}",
     "noteText": "Prefere outro idioma? Troque nas Configurações."
   },
