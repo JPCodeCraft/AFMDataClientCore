@@ -19,5 +19,38 @@
     "blackMarketHint": "O loot usa o EMV do Mercado Negro quando o item tem um; senão, usa o EMV Real.",
     "royalHint": "O loot usa o EMV Real, o valor que os baús do jogo mostram. Itens sem EMV Real usam o EMV do Mercado Negro.",
     "switchHint": "A troca também atualiza o loot pego desde esta atualização, com os totais. O loot mais antigo mantém o valor."
+  },
+  "server": {
+    "americas": "Américas",
+    "asia": "Ásia",
+    "europe": "Europa"
+  },
+  "quality": {
+    "normal": "Normal",
+    "good": "Bom",
+    "outstanding": "Excepcional",
+    "excellent": "Excelente",
+    "masterpiece": "Obra-prima",
+    "unknown": "Desconhecida"
+  },
+  "place": {
+    "dungeon": "Masmorra",
+    "staticDungeon": "Masmorra estática",
+    "corruptedDungeon": "Masmorra Corrompida",
+    "mistsDungeon": "Masmorra das Brumas",
+    "abyssalDepths": "Profundezas Abissais",
+    "ancientLands": "Terras Ancestrais",
+    "unknown": "Mapa desconhecido"
+  },
+  "time": {
+    "daysHours": "{days}d {hours}h",
+    "hoursMinutes": "{hours}h {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}s",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}s",
+    "underMinute": "<1m",
+    "perHour": "{amount} / h",
+    "today": "Hoje {time}",
+    "yesterday": "Ontem {time}"
   }
 }
