@@ -19,5 +19,38 @@
     "blackMarketHint": "Loot uses the Black Market EMV when the item has one, otherwise the Royal EMV.",
     "royalHint": "Loot uses the Royal EMV, the value in-game chests show. Items without one use the Black Market EMV.",
     "switchHint": "Switching also updates loot picked up since this update, totals included. Older loot keeps its value."
+  },
+  "server": {
+    "americas": "Americas",
+    "asia": "Asia",
+    "europe": "Europe"
+  },
+  "quality": {
+    "normal": "Normal",
+    "good": "Good",
+    "outstanding": "Outstanding",
+    "excellent": "Excellent",
+    "masterpiece": "Masterpiece",
+    "unknown": "Unknown"
+  },
+  "place": {
+    "dungeon": "Dungeon",
+    "staticDungeon": "Static dungeon",
+    "corruptedDungeon": "Corrupted dungeon",
+    "mistsDungeon": "Mists dungeon",
+    "abyssalDepths": "Abyssal Depths",
+    "ancientLands": "Ancient Lands",
+    "unknown": "Unknown map"
+  },
+  "time": {
+    "daysHours": "{days}d {hours}h",
+    "hoursMinutes": "{hours}h {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}s",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}s",
+    "underMinute": "<1m",
+    "perHour": "{amount} / h",
+    "today": "Today {time}",
+    "yesterday": "Yesterday {time}"
   }
 }

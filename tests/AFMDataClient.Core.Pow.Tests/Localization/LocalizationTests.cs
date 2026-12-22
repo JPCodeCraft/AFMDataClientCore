@@ -1,5 +1,6 @@
 using System.Globalization;
 using AFMDataClient.Core.Localization;
+using AlbionDataAvalonia.Items;
 using Xunit;
 
 namespace AFMDataClient.Core.Tests;
@@ -78,4 +79,24 @@ public class LocalizationTests
 
     private static string Format(string message, params (string Name, object? Value)[] arguments) =>
         IcuMessage.Parse(message).Format("en", arguments.ToDictionary(x => x.Name, x => x.Value), English);
+
+    // Saved sessions and trades keep the English names, so a renamed text must not leave one without its key.
+    [Fact]
+    public void Shared_words_and_times_have_texts_in_English()
+    {
+        var texts = TextCatalog.Load("en", typeof(LocalizationTests).Assembly);
+        string[] names = ["Dungeon", "Static dungeon", "Corrupted dungeon", "Mists dungeon", "Abyssal Depths", "Ancient Lands", "Unknown map", "Thetford"];
+        Assert.Equal(names, names.Select(name => texts.Place(name)));
+        Assert.Equal(["Americas", "Asia", "Europe"], new[] { "Americas", "Asia", "Europe" }.Select(name => texts.Server(name)));
+        Assert.Equal(ItemQuality.OptionsWithUnknown.Select(option => option.Name), ItemQuality.OptionsWithUnknown.Select(option => texts.Quality(option.Index)));
+        Assert.Equal(["2d 5h", "5h 22m", "12m 5s", "45s"],
+            new[] { new TimeSpan(2, 5, 9, 0), new TimeSpan(5, 22, 40), new TimeSpan(0, 12, 5), TimeSpan.FromSeconds(45.9) }.Select(time => texts.Duration(time)));
+    }
+
+    [Theory]
+    [InlineData("en", "Oct 20")]
+    [InlineData("pt-br", "20 de out.")]
+    [InlineData("ja", "10月20日")]
+    public void Dates_read_in_the_language_order(string language, string expected) =>
+        Assert.Equal(expected, TextCatalog.Load(language, typeof(LocalizationTests).Assembly).MonthDay(new DateTime(2026, 10, 20)));
 }
