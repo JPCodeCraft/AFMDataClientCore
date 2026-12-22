@@ -20,6 +20,10 @@ public static class CommonTexts
     /// <summary>Names or short texts in a row: "a, b, c".</summary>
     public static string List(this TextCatalog texts, IEnumerable<string> parts) => string.Join(texts.Get("shared.listSeparator"), parts);
 
+    /// <summary>Two sentences one after the other. Japanese and Chinese have no space between sentences.</summary>
+    public static string Sentences(this TextCatalog texts, string first, string second) =>
+        first + (texts.Language.Code is "ja" or "zh-cn" or "zh-tw" ? "" : " ") + second;
+
     /// <summary>An item quality from 1 to 5; anything else is unknown.</summary>
     public static string Quality(this TextCatalog texts, int quality) => quality switch
     {
