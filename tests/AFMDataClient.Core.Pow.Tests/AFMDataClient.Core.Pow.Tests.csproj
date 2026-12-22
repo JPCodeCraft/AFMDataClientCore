@@ -11,5 +11,6 @@
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" PrivateAssets="all" />
     <ProjectReference Include="../../src/AFMDataClient.Core/AFMDataClient.Core.csproj" />
+    <Compile Include="../Shared/TextProblems.cs" Link="Localization/TextProblems.cs" />
   </ItemGroup>
 </Project>

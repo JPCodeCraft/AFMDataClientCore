@@ -1,0 +1,22 @@
+{
+  "actions": {
+    "cancel": "Cancelar",
+    "clear": "Limpar",
+    "copy": "Copiar",
+    "delete": "Excluir",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "Idioma",
+    "noteTitle": "O app agora está em {language}",
+    "noteText": "Prefere outro idioma? Troque nas Configurações."
+  },
+  "lootValue": {
+    "title": "Valor do loot",
+    "blackMarket": "EMV do Mercado Negro",
+    "royal": "EMV Real",
+    "blackMarketHint": "O loot usa o EMV do Mercado Negro quando o item tem um; senão, usa o EMV Real.",
+    "royalHint": "O loot usa o EMV Real, o valor que os baús do jogo mostram. Itens sem EMV Real usam o EMV do Mercado Negro.",
+    "switchHint": "A troca também atualiza o loot pego desde esta atualização, com os totais. O loot mais antigo mantém o valor."
+  }
+}

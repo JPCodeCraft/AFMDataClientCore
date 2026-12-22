@@ -1,0 +1,22 @@
+{
+  "actions": {
+    "cancel": "Cancel",
+    "clear": "Clear",
+    "copy": "Copy",
+    "delete": "Delete",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "Language",
+    "noteTitle": "The app is now in {language}",
+    "noteText": "Prefer another language? Change it in Settings."
+  },
+  "lootValue": {
+    "title": "Loot value",
+    "blackMarket": "Black Market EMV",
+    "royal": "Royal EMV",
+    "blackMarketHint": "Loot uses the Black Market EMV when the item has one, otherwise the Royal EMV.",
+    "royalHint": "Loot uses the Royal EMV, the value in-game chests show. Items without one use the Black Market EMV.",
+    "switchHint": "Switching also updates loot picked up since this update, totals included. Older loot keeps its value."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "shared.actions.cancel": "77dfd2135f4d",
+  "shared.actions.clear": "719ea396ad92",
+  "shared.actions.copy": "af74f7c5362a",
+  "shared.actions.delete": "f6fdbe48dc54",
+  "shared.actions.ok": "9ce3bd4224c8",
+  "shared.language.noteText": "d6426ad57030",
+  "shared.language.noteTitle": "3f5be0c88106",
+  "shared.language.title": "89b86ab0e66f",
+  "shared.lootValue.blackMarket": "7acb01b47ae5",
+  "shared.lootValue.blackMarketHint": "a356f0adce55",
+  "shared.lootValue.royal": "a6f0fdec1b53",
+  "shared.lootValue.royalHint": "738c6972e662",
+  "shared.lootValue.switchHint": "c45b841be4a7",
+  "shared.lootValue.title": "ab6a971b0867"
+}

@@ -1,0 +1,22 @@
+{
+  "enabled": [],
+  "scopes": {
+    "shared": {
+      "en": "complete",
+      "pt-br": "complete",
+      "de": "missing",
+      "fr": "missing",
+      "ru": "missing",
+      "pl": "missing",
+      "es": "missing",
+      "it": "missing",
+      "zh-cn": "missing",
+      "zh-tw": "missing",
+      "ko": "missing",
+      "ja": "missing",
+      "id": "missing",
+      "tr": "missing",
+      "ar": "missing"
+    }
+  }
+}
