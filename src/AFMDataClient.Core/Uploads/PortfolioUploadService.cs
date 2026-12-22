@@ -1,4 +1,5 @@
 using AFMDataClient.Core;
+using AFMDataClient.Core.Localization;
 using AlbionDataAvalonia.Network.Models;
 
 using Serilog;
@@ -19,7 +20,6 @@ namespace AlbionDataAvalonia.Network.Services;
 public sealed class PortfolioUploadService : IDisposable
 {
     public const int MaxPortfolioImportPostCount = 5;
-    private const string MasterpieceRequiredMessage = "Portfolio requires AFM Masterpiece entitlement.";
     private static readonly TimeSpan MasterpieceDenialCacheDuration = TimeSpan.FromMinutes(30);
 
     private static readonly JsonSerializerOptions SerializerOptions = new()
@@ -31,12 +31,15 @@ public sealed class PortfolioUploadService : IDisposable
 
     private readonly UploadCoordinator _uploads;
     private readonly IUploadAuthSession _authService;
+    private readonly TextCatalog _texts;
     private readonly AsyncLocal<string?> _expectedAccount = new();
     private readonly SemaphoreSlim _importGate = new(1, 1);
     private CachedEntitlementDenial? _masterpieceDenial;
 
-    public PortfolioUploadService(ClientCore core)
+    /// <param name="texts">The app's language, for the messages in results. The log stays English.</param>
+    public PortfolioUploadService(ClientCore core, TextCatalog texts)
     {
+        _texts = texts;
         _uploads = core.Uploads;
         _authService = core.Auth;
     }
@@ -51,9 +54,9 @@ public sealed class PortfolioUploadService : IDisposable
         return postCount > MaxPortfolioImportPostCount;
     }
 
-    public static string CreatePostLimitMessage(int postCount)
+    public static string CreatePostLimitMessage(int postCount, TextCatalog texts)
     {
-        return $"Selection would update {postCount:N0} Portfolio positions. Select at most {MaxPortfolioImportPostCount:N0} item/server/quality groups.";
+        return texts.Get("shared.portfolio.limit", ("count", postCount), ("max", MaxPortfolioImportPostCount));
     }
 
     public static int EstimatePortfolioPostCount(IEnumerable<PortfolioTradePostEstimate> trades)
@@ -81,14 +84,13 @@ public sealed class PortfolioUploadService : IDisposable
         _expectedAccount.Value = _authService.AccountId;
         if (!await EnsureValidAuthAsync(cancellationToken))
         {
-            const string message = "Sign in to AFM before adding trades to Portfolio.";
             Log.Warning("Portfolio uploaded trade id refresh skipped because the user is not signed in");
-            return PortfolioUploadedTradeIdsResult.Failed(message);
+            return PortfolioUploadedTradeIdsResult.Failed(_texts.Get("shared.portfolio.signIn"));
         }
         if (HasCachedMasterpieceDenial())
         {
             Log.Debug("Portfolio uploaded trade id refresh skipped because the Masterpiece denial is cached");
-            return PortfolioUploadedTradeIdsResult.Failed(MasterpieceRequiredMessage);
+            return PortfolioUploadedTradeIdsResult.Failed(_texts.Get("shared.portfolio.entitlement"));
         }
 
         try
@@ -104,12 +106,12 @@ public sealed class PortfolioUploadService : IDisposable
         catch (PortfolioUploadException ex)
         {
             Log.Warning("Portfolio uploaded trade id refresh failed: {Reason}", ex.Message);
-            return PortfolioUploadedTradeIdsResult.Failed(ex.Message);
+            return PortfolioUploadedTradeIdsResult.Failed(ex.UserMessage);
         }
         catch (Exception ex)
         {
             Log.Warning(ex, "Portfolio uploaded trade id refresh failed");
-            return PortfolioUploadedTradeIdsResult.Failed("Failed to load portfolio positions.");
+            return PortfolioUploadedTradeIdsResult.Failed(_texts.Get("shared.portfolio.loadFailed"));
         }
     }
 
@@ -146,7 +148,7 @@ public sealed class PortfolioUploadService : IDisposable
         var postCount = groupedRequests.Count(group => group.Key != null);
         if (IsPostLimitExceeded(postCount))
         {
-            var message = CreatePostLimitMessage(postCount);
+            var message = CreatePostLimitMessage(postCount, _texts);
             Log.Warning(
                 "Portfolio import rejected before upload because it would require {PostCount} position saves. MaxPostCount={MaxPostCount} TradeCount={TradeCount}",
                 postCount,
@@ -169,15 +171,14 @@ public sealed class PortfolioUploadService : IDisposable
 
         if (!await EnsureValidAuthAsync(cancellationToken))
         {
-            const string message = "Sign in to AFM before adding trades to Portfolio.";
-            Log.Warning("Portfolio import failed before upload: {Reason}. TradeCount={TradeCount}", message, requests.Count);
-            FailAll(result, requests, message);
+            Log.Warning("Portfolio import failed before upload because the user is not signed in. TradeCount={TradeCount}", requests.Count);
+            FailAll(result, requests, _texts.Get("shared.portfolio.signIn"));
             return result;
         }
         if (HasCachedMasterpieceDenial())
         {
             Log.Debug("Portfolio import skipped because the Masterpiece denial is cached. TradeCount={TradeCount}", requests.Count);
-            FailAll(result, requests, MasterpieceRequiredMessage);
+            FailAll(result, requests, _texts.Get("shared.portfolio.entitlement"));
             return result;
         }
 
@@ -191,13 +192,13 @@ public sealed class PortfolioUploadService : IDisposable
         catch (PortfolioUploadException ex)
         {
             Log.Warning("Portfolio import failed while loading positions: {Reason}", ex.Message);
-            FailAll(result, requests, ex.Message);
+            FailAll(result, requests, ex.UserMessage);
             return result;
         }
         catch (Exception ex)
         {
             Log.Warning(ex, "Portfolio import failed while loading positions");
-            FailAll(result, requests, "Failed to load portfolio positions.");
+            FailAll(result, requests, _texts.Get("shared.portfolio.loadFailed"));
             return result;
         }
 
@@ -219,7 +220,7 @@ public sealed class PortfolioUploadService : IDisposable
                         request.ItemId,
                         request.QualityIndex);
                 }
-                result.Errors.Add("Some trades could not be mapped to an AFM server.");
+                result.Errors.Add(_texts.Get("shared.portfolio.noServer"));
                 continue;
             }
 
@@ -355,7 +356,7 @@ public sealed class PortfolioUploadService : IDisposable
                         key.Value.Server,
                         item.Request.QualityIndex);
                 }
-                result.Errors.Add(ex.Message);
+                result.Errors.Add(ex.UserMessage);
             }
             catch (Exception ex)
             {
@@ -370,7 +371,7 @@ public sealed class PortfolioUploadService : IDisposable
                         key.Value.Server,
                         item.Request.QualityIndex);
                 }
-                result.Errors.Add($"Failed to save {key.Value.UniqueName} to Portfolio.");
+                result.Errors.Add(_texts.Get("shared.portfolio.saveFailed", ("item", key.Value.UniqueName)));
             }
         }
 
@@ -396,9 +397,9 @@ public sealed class PortfolioUploadService : IDisposable
     {
         var account = _expectedAccount.Value;
         if (string.IsNullOrWhiteSpace(account) || account != _authService.AccountId)
-            throw new PortfolioUploadException("Your AFM account changed. Retry the operation after signing in.");
+            throw new PortfolioUploadException("The AFM account changed.", _texts.Get("shared.portfolio.accountChanged"));
         return await _uploads.SendAfmAsync(method, "portfolio/positions", payload, account, token, backend: true).ConfigureAwait(false)
-            ?? throw new PortfolioUploadException("Your AFM session expired. Sign in again before adding trades to Portfolio.");
+            ?? throw new PortfolioUploadException("The AFM session expired.", _texts.Get("shared.portfolio.sessionExpired"));
     }
     private async Task<List<PortfolioPositionDto>> LoadPortfolioPositionsAsync(CancellationToken cancellationToken)
     {
@@ -451,7 +452,7 @@ public sealed class PortfolioUploadService : IDisposable
         }
         if (!response.IsSuccessStatusCode)
         {
-            throw new PortfolioUploadException(await CreateFailureMessageAsync(response));
+            throw await CreateFailureAsync(response);
         }
 
         return await readAsync(response);
@@ -550,15 +551,13 @@ public sealed class PortfolioUploadService : IDisposable
         return dateTime.ToUniversalTime().ToString("O");
     }
 
-    private static async Task<string> CreateFailureMessageAsync(HttpResponseMessage response)
+    private async Task<PortfolioUploadException> CreateFailureAsync(HttpResponseMessage response)
     {
         var body = await SafeReadResponseBodyAsync(response);
-        if (response.StatusCode == HttpStatusCode.Forbidden)
-        {
-            return MasterpieceRequiredMessage;
-        }
-
-        return $"Portfolio upload failed with {(int)response.StatusCode} {response.ReasonPhrase}: {body}";
+        var status = $"{(int)response.StatusCode} {response.ReasonPhrase}";
+        return response.StatusCode == HttpStatusCode.Forbidden
+            ? new PortfolioUploadException("Portfolio requires AFM Masterpiece entitlement.", _texts.Get("shared.portfolio.entitlement"))
+            : new PortfolioUploadException($"Portfolio upload failed with {status}: {body}", _texts.Get("shared.portfolio.requestFailed", ("status", status), ("details", body)));
     }
 
     private static async Task<string> SafeReadResponseBodyAsync(HttpResponseMessage response)
@@ -605,11 +604,9 @@ public sealed class PortfolioUploadService : IDisposable
 
     private sealed record CachedEntitlementDenial(string UserId, DateTimeOffset ExpiresAt);
 
-    private sealed class PortfolioUploadException : Exception
+    // Message is the English reason for the log; UserMessage is what the app shows.
+    private sealed class PortfolioUploadException(string message, string userMessage) : Exception(message)
     {
-        public PortfolioUploadException(string message)
-            : base(message)
-        {
-        }
+        public string UserMessage { get; } = userMessage;
     }
 }

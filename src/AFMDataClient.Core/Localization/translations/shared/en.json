@@ -60,5 +60,16 @@
     "perHour": "{amount} / h",
     "today": "Today {time}",
     "yesterday": "Yesterday {time}"
+  },
+  "portfolio": {
+    "entitlement": "Portfolio requires AFM Masterpiece entitlement.",
+    "limit": "Selection would update {count} Portfolio positions. Select at most {max} item/server/quality groups.",
+    "signIn": "Sign in to AFM before adding trades to Portfolio.",
+    "loadFailed": "Failed to load portfolio positions.",
+    "noServer": "Some trades could not be mapped to an AFM server.",
+    "saveFailed": "Failed to save {item} to Portfolio.",
+    "accountChanged": "Your AFM account changed. Retry the operation after signing in.",
+    "sessionExpired": "Your AFM session expired. Sign in again before adding trades to Portfolio.",
+    "requestFailed": "Portfolio upload failed with {status}: {details}"
   }
 }
