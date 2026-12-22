@@ -19,6 +19,9 @@ public class NewEquipmentItemEvent : BaseEvent
 
     public NewItem? Item { get; }
 
+    /// <summary>The spells chosen on the item, by slot: the numbers hits and heals name as their cause.</summary>
+    public IReadOnlyList<int> Spells { get; } = [];
+
     public NewEquipmentItemEvent(Dictionary<byte, object> parameters) : base(parameters)
     {
         Log.Verbose("Got {PacketType} packet.", GetType());
@@ -29,6 +32,7 @@ public class NewEquipmentItemEvent : BaseEvent
             var shifted = parameters.TryGetValue(6, out var parameterSix) && parameterSix is string;
             var qualityKey = shifted ? (byte)7 : (byte)6;
             var durabilityKey = shifted ? (byte)8 : (byte)7;
+            var spellsKey = shifted ? (byte)9 : (byte)8;
             if (parameters.TryGetValue(0, out object? objectIdValue))
             {
                 objectId = objectIdValue.ToLong();
@@ -70,6 +74,12 @@ public class NewEquipmentItemEvent : BaseEvent
             if (parsedDurability is >= 0)
             {
                 durability = parsedDurability.Value / 10000;
+            }
+
+            // Spells arrive as a byte, short or int array, whichever fits the largest number.
+            if (parameters.TryGetValue(spellsKey, out object? spellsValue) && spellsValue is Array)
+            {
+                Spells = spellsValue.ToIntArray();
             }
 
             if (parameters.TryGetValue(11, out object? isAwakenedValue))

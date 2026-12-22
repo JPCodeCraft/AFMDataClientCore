@@ -12,6 +12,9 @@ public class NewCharacterEvent : BaseEvent
     public string Name { get; } = string.Empty;
     public string? GuildName { get; }
     public string? AllianceName { get; }
+    // Item indexes of the character's gear, one per slot; slot 0 is the weapon.
+    public int[] Equipment { get; } = [];
+    public int? MainHandItemIndex => CharacterEquipment.MainHand(Equipment);
 
     public NewCharacterEvent(Dictionary<byte, object> parameters) : base(parameters)
     {
@@ -36,6 +39,11 @@ public class NewCharacterEvent : BaseEvent
             if (parameters.TryGetValue(8, out object? guildName))
             {
                 GuildName = guildName?.ToString() ?? string.Empty;
+            }
+
+            if (parameters.TryGetValue(40, out object? equipment))
+            {
+                Equipment = CharacterEquipment.Read(equipment);
             }
 
             if (parameters.TryGetValue(51, out object? allianceName))
