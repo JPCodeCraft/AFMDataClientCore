@@ -1,0 +1,81 @@
+{
+  "listSeparator": "、",
+  "actions": {
+    "cancel": "キャンセル",
+    "clear": "クリア",
+    "copy": "コピー",
+    "delete": "削除",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "言語",
+    "change": "言語を変更",
+    "noteTitle": "アプリの表示言語が{language}になりました",
+    "noteText": "別の言語がいい場合は、{settings}で変更できます。"
+  },
+  "itemNames": {
+    "title": "アイテム名",
+    "hint": "モブと呪文の名前もこの言語になります。",
+    "sameAsApp": "アプリと同じ"
+  },
+  "lootValue": {
+    "title": "戦利品の価値",
+    "blackMarket": "闇市場のEMV",
+    "royal": "王家の都市のEMV",
+    "blackMarketHint": "戦利品は闇市場のEMVで計算します。ないアイテムは王家の都市のEMVを使います。",
+    "royalHint": "戦利品は、ゲーム内のチェストに表示される王家の都市のEMVで計算します。ないアイテムは闇市場のEMVを使います。",
+    "switchHint": "切り替えると、このアップデート以降に取得した戦利品も合計を含めて更新されます。それより古い戦利品の価値は変わりません。"
+  },
+  "server": {
+    "americas": "アメリカ",
+    "asia": "アジア",
+    "europe": "ヨーロッパ"
+  },
+  "quality": {
+    "normal": "ノーマル",
+    "good": "良好",
+    "outstanding": "傑出",
+    "excellent": "エクセレント",
+    "masterpiece": "最高傑作",
+    "unknown": "不明"
+  },
+  "place": {
+    "blackMarket": "闇市場",
+    "dungeon": "ダンジョン",
+    "staticDungeon": "固定ダンジョン",
+    "corruptedDungeon": "堕落したダンジョン",
+    "mistsDungeon": "霧のダンジョン",
+    "abyssalDepths": "アビスの深海",
+    "ancientLands": "古代の地",
+    "mists": "霧",
+    "hellgate": "ヘルゲート",
+    "expedition": "探検",
+    "arena": "アリーナ",
+    "island": "島",
+    "hideout": "隠れ家",
+    "unknown": "不明なマップ",
+    "unknownPlace": "不明"
+  },
+  "time": {
+    "daysHours": "{days}日{hours}時間",
+    "hoursMinutes": "{hours}時間{minutes}分",
+    "minutesSeconds": "{minutes}分{seconds}秒",
+    "minutes": "{minutes}分",
+    "seconds": "{seconds}秒",
+    "underMinute": "1分未満",
+    "perHour": "{amount} / 時間",
+    "today": "今日 {time}",
+    "yesterday": "昨日 {time}"
+  },
+  "portfolio": {
+    "entitlement": "ポートフォリオにはAFMの最高傑作プランが必要です。",
+    "limit": "この選択ではポートフォリオのポジション{count}件が更新されます。アイテム・サーバー・品質の組み合わせは{max}件まで選べます。",
+    "signIn": "ポートフォリオに取引を追加するには、先にAFMにサインインしてください。",
+    "loadFailed": "ポートフォリオのポジションを読み込めませんでした。",
+    "noServer": "一部の取引は、AFMのどのサーバーのものか判別できませんでした。",
+    "saveFailed": "{item}をポートフォリオに保存できませんでした。",
+    "accountChanged": "AFMアカウントが変わりました。サインインしてからもう一度お試しください。",
+    "sessionExpired": "AFMのサインインの有効期限が切れました。もう一度サインインしてから、ポートフォリオに取引を追加してください。",
+    "requestFailed": "ポートフォリオへのアップロードに失敗しました（{status}）：{details}"
+  }
+}

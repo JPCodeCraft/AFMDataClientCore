@@ -1,0 +1,81 @@
+{
+  "listSeparator": ", ",
+  "actions": {
+    "cancel": "Anuluj",
+    "clear": "Wyczyść",
+    "copy": "Kopiuj",
+    "delete": "Usuń",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "Język",
+    "change": "Zmień język",
+    "noteTitle": "Język aplikacji: {language}",
+    "noteText": "Wolisz inny język? Zmień go tutaj: {settings}."
+  },
+  "itemNames": {
+    "title": "Nazwy przedmiotów",
+    "hint": "Moby i umiejętności też używają tego języka.",
+    "sameAsApp": "Jak w aplikacji"
+  },
+  "lootValue": {
+    "title": "Wartość łupów",
+    "blackMarket": "EMV Czarnego Rynku",
+    "royal": "EMV królewski",
+    "blackMarketHint": "Łupy używają EMV Czarnego Rynku, jeśli przedmiot go ma, a jeśli nie, EMV królewskiego.",
+    "royalHint": "Łupy używają EMV królewskiego, czyli wartości pokazywanej przez skrzynie w grze. Przedmioty bez niego używają EMV Czarnego Rynku.",
+    "switchHint": "Zmiana przelicza też łupy podniesione od tej aktualizacji, razem z sumami. Starsze łupy zachowują swoją wartość."
+  },
+  "server": {
+    "americas": "Ameryki",
+    "asia": "Azja",
+    "europe": "Europa"
+  },
+  "quality": {
+    "normal": "Normalna",
+    "good": "Dobra",
+    "outstanding": "Znakomita",
+    "excellent": "Doskonała",
+    "masterpiece": "Legendarna",
+    "unknown": "Nieznana"
+  },
+  "place": {
+    "blackMarket": "Czarny Rynek",
+    "dungeon": "Loch",
+    "staticDungeon": "Loch Statyczny",
+    "corruptedDungeon": "Przeklęty Loch",
+    "mistsDungeon": "Loch w Mgłach",
+    "abyssalDepths": "Głębiny",
+    "ancientLands": "Pradawne Krainy",
+    "mists": "Mgły",
+    "hellgate": "Brama Piekieł",
+    "expedition": "Ekspedycja",
+    "arena": "Arena",
+    "island": "Wyspa",
+    "hideout": "Kryjówka",
+    "unknown": "Nieznana mapa",
+    "unknownPlace": "Nieznane"
+  },
+  "time": {
+    "daysHours": "{days}d {hours}h",
+    "hoursMinutes": "{hours}h {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}s",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}s",
+    "underMinute": "<1m",
+    "perHour": "{amount} / h",
+    "today": "Dziś {time}",
+    "yesterday": "Wczoraj {time}"
+  },
+  "portfolio": {
+    "entitlement": "Portfel wymaga planu Legendarnego AFM.",
+    "limit": "Zaznaczenie zmieniłoby pozycje w Portfelu: {count}. Zaznacz maksymalnie {max} grup przedmiot/serwer/jakość.",
+    "signIn": "Zaloguj się do AFM, żeby dodawać transakcje do Portfela.",
+    "loadFailed": "Nie udało się wczytać pozycji z Portfela.",
+    "noServer": "Nie udało się przypisać niektórych transakcji do serwera AFM.",
+    "saveFailed": "Nie udało się zapisać w Portfelu: {item}.",
+    "accountChanged": "Twoje konto AFM się zmieniło. Zaloguj się i spróbuj ponownie.",
+    "sessionExpired": "Twoja sesja AFM wygasła. Zaloguj się ponownie, żeby dodawać transakcje do Portfela.",
+    "requestFailed": "Wysyłanie do Portfela nie powiodło się, błąd {status}: {details}"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "listSeparator": "、",
+  "actions": {
+    "cancel": "取消",
+    "clear": "清除",
+    "copy": "複製",
+    "delete": "刪除",
+    "ok": "確定"
+  },
+  "language": {
+    "title": "語言",
+    "change": "變更語言",
+    "noteTitle": "應用程式目前使用{language}",
+    "noteText": "想用其他語言？可以在「{settings}」變更。"
+  },
+  "itemNames": {
+    "title": "物品名稱",
+    "hint": "野怪和技能也會使用這個語言。",
+    "sameAsApp": "與應用程式相同"
+  },
+  "lootValue": {
+    "title": "戰利品價值",
+    "blackMarket": "黑市 EMV",
+    "royal": "皇家 EMV",
+    "blackMarketHint": "物品有黑市 EMV 時，戰利品以黑市 EMV 計算，否則使用皇家 EMV。",
+    "royalHint": "戰利品以皇家 EMV 計算，也就是遊戲內箱子顯示的價值。沒有皇家 EMV 的物品使用黑市 EMV。",
+    "switchHint": "切換後，這次更新以來拾取的戰利品也會重新計算，包括總計。更早的戰利品維持原本的價值。"
+  },
+  "server": {
+    "americas": "美洲",
+    "asia": "亞洲",
+    "europe": "歐洲"
+  },
+  "quality": {
+    "normal": "一般",
+    "good": "良好",
+    "outstanding": "優秀",
+    "excellent": "卓越",
+    "masterpiece": "傑出",
+    "unknown": "未知"
+  },
+  "place": {
+    "blackMarket": "黑市",
+    "dungeon": "地下城",
+    "staticDungeon": "固定地下城",
+    "corruptedDungeon": "腐化地下城",
+    "mistsDungeon": "迷霧地下城",
+    "abyssalDepths": "無底深淵",
+    "ancientLands": "遠古之地",
+    "mists": "迷霧",
+    "hellgate": "煉獄之門",
+    "expedition": "遠征",
+    "arena": "競技場",
+    "island": "島嶼",
+    "hideout": "藏身地堡",
+    "unknown": "未知地圖",
+    "unknownPlace": "未知"
+  },
+  "time": {
+    "daysHours": "{days}天{hours}小時",
+    "hoursMinutes": "{hours}小時{minutes}分",
+    "minutesSeconds": "{minutes}分{seconds}秒",
+    "minutes": "{minutes}分",
+    "seconds": "{seconds}秒",
+    "underMinute": "<1分",
+    "perHour": "{amount} / 小時",
+    "today": "今天 {time}",
+    "yesterday": "昨天 {time}"
+  },
+  "portfolio": {
+    "entitlement": "投資組合需要 AFM 傑出訂閱。",
+    "limit": "這次選取會更新 {count} 個投資組合持倉。最多只能選 {max} 個物品/伺服器/品質分組。",
+    "signIn": "請先登入 AFM，再把交易加入投資組合。",
+    "loadFailed": "無法載入投資組合持倉。",
+    "noServer": "部分交易找不到對應的 AFM 伺服器。",
+    "saveFailed": "無法將 {item} 儲存到投資組合。",
+    "accountChanged": "你的 AFM 帳號已變更。請登入後再試一次。",
+    "sessionExpired": "你的 AFM 登入已過期。請重新登入，再把交易加入投資組合。",
+    "requestFailed": "上傳到投資組合失敗，狀態碼 {status}：{details}"
+  }
+}

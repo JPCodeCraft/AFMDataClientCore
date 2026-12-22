@@ -1,0 +1,81 @@
+{
+  "listSeparator": ", ",
+  "actions": {
+    "cancel": "Annulla",
+    "clear": "Cancella",
+    "copy": "Copia",
+    "delete": "Elimina",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "Lingua",
+    "change": "Cambia lingua",
+    "noteTitle": "Ora l’app è in {language}",
+    "noteText": "Preferisci un’altra lingua? Cambiala in {settings}."
+  },
+  "itemNames": {
+    "title": "Nomi degli oggetti",
+    "hint": "Anche mob e abilità usano questa lingua.",
+    "sameAsApp": "Come l’app"
+  },
+  "lootValue": {
+    "title": "Valore del bottino",
+    "blackMarket": "EMV Mercato Nero",
+    "royal": "EMV regale",
+    "blackMarketHint": "Il bottino usa l’EMV Mercato Nero se l’oggetto ne ha uno, altrimenti l’EMV regale.",
+    "royalHint": "Il bottino usa l’EMV regale, il valore mostrato dai forzieri nel gioco. Gli oggetti che non ce l’hanno usano l’EMV Mercato Nero.",
+    "switchHint": "Il cambio aggiorna anche il bottino preso da questo aggiornamento in poi, totali compresi. Il bottino più vecchio mantiene il suo valore."
+  },
+  "server": {
+    "americas": "Americas",
+    "asia": "Asia",
+    "europe": "Europe"
+  },
+  "quality": {
+    "normal": "Normale",
+    "good": "Buona",
+    "outstanding": "Sublime",
+    "excellent": "Eccellente",
+    "masterpiece": "Capolavoro",
+    "unknown": "Sconosciuta"
+  },
+  "place": {
+    "blackMarket": "Mercato Nero",
+    "dungeon": "Dungeon",
+    "staticDungeon": "Dungeon Statico",
+    "corruptedDungeon": "Dungeon Corrotto",
+    "mistsDungeon": "Dungeon delle Nebbie",
+    "abyssalDepths": "Abyssal Depths",
+    "ancientLands": "Terre Ancestrali",
+    "mists": "Nebbie",
+    "hellgate": "Hellgate",
+    "expedition": "Spedizione",
+    "arena": "Arena",
+    "island": "Isola",
+    "hideout": "Nascondiglio",
+    "unknown": "Mappa sconosciuta",
+    "unknownPlace": "Sconosciuto"
+  },
+  "time": {
+    "daysHours": "{days}g {hours}h",
+    "hoursMinutes": "{hours}h {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}s",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}s",
+    "underMinute": "<1m",
+    "perHour": "{amount} / h",
+    "today": "Oggi {time}",
+    "yesterday": "Ieri {time}"
+  },
+  "portfolio": {
+    "entitlement": "Il Portfolio richiede il piano Capolavoro di AFM.",
+    "limit": "La selezione modificherebbe {count} posizioni del Portfolio. Seleziona al massimo {max} gruppi oggetto/server/qualità.",
+    "signIn": "Accedi ad AFM prima di aggiungere scambi al Portfolio.",
+    "loadFailed": "Impossibile caricare le posizioni del Portfolio.",
+    "noServer": "Impossibile associare alcuni scambi a un server di AFM.",
+    "saveFailed": "Impossibile salvare {item} nel Portfolio.",
+    "accountChanged": "Il tuo account AFM è cambiato. Accedi e riprova.",
+    "sessionExpired": "La tua sessione AFM è scaduta. Accedi di nuovo prima di aggiungere scambi al Portfolio.",
+    "requestFailed": "Invio al Portfolio non riuscito con {status}: {details}"
+  }
+}

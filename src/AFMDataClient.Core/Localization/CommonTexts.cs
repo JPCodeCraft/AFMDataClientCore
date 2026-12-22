@@ -17,6 +17,9 @@ public static class CommonTexts
         _ => name
     };
 
+    /// <summary>Names or short texts in a row: "a, b, c".</summary>
+    public static string List(this TextCatalog texts, IEnumerable<string> parts) => string.Join(texts.Get("shared.listSeparator"), parts);
+
     /// <summary>An item quality from 1 to 5; anything else is unknown.</summary>
     public static string Quality(this TextCatalog texts, int quality) => quality switch
     {

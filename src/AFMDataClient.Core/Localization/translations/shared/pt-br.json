@@ -1,4 +1,5 @@
 {
+  "listSeparator": ", ",
   "actions": {
     "cancel": "Cancelar",
     "clear": "Limpar",

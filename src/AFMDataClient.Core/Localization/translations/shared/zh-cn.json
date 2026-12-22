@@ -1,0 +1,81 @@
+{
+  "listSeparator": "、",
+  "actions": {
+    "cancel": "取消",
+    "clear": "清除",
+    "copy": "复制",
+    "delete": "删除",
+    "ok": "确定"
+  },
+  "language": {
+    "title": "语言",
+    "change": "更改语言",
+    "noteTitle": "应用现在使用{language}",
+    "noteText": "想用其他语言？可在{settings}中更改。"
+  },
+  "itemNames": {
+    "title": "物品名称",
+    "hint": "野怪和技能也使用此语言。",
+    "sameAsApp": "与应用相同"
+  },
+  "lootValue": {
+    "title": "战利品价值",
+    "blackMarket": "黑市 EMV",
+    "royal": "皇家 EMV",
+    "blackMarketHint": "物品有黑市 EMV 时，战利品按黑市 EMV 计算，否则用皇家 EMV。",
+    "royalHint": "战利品按皇家 EMV 计算，也就是游戏内箱子显示的价值。没有皇家 EMV 的物品用黑市 EMV。",
+    "switchHint": "切换后，本次更新以来拾取的战利品和总计也会一起更新。更早的战利品保持原来的价值。"
+  },
+  "server": {
+    "americas": "美洲",
+    "asia": "亚洲",
+    "europe": "欧洲"
+  },
+  "quality": {
+    "normal": "普通",
+    "good": "良好",
+    "outstanding": "优秀",
+    "excellent": "杰出",
+    "masterpiece": "不凡",
+    "unknown": "未知"
+  },
+  "place": {
+    "blackMarket": "黑市",
+    "dungeon": "地下城",
+    "staticDungeon": "固定地下城",
+    "corruptedDungeon": "腐蚀地下城",
+    "mistsDungeon": "迷雾地下城",
+    "abyssalDepths": "无底深渊",
+    "ancientLands": "远古之地",
+    "mists": "迷雾",
+    "hellgate": "炼狱之门",
+    "expedition": "远征",
+    "arena": "竞技场",
+    "island": "岛屿",
+    "hideout": "藏身地堡",
+    "unknown": "未知地图",
+    "unknownPlace": "未知"
+  },
+  "time": {
+    "daysHours": "{days}天{hours}小时",
+    "hoursMinutes": "{hours}小时{minutes}分",
+    "minutesSeconds": "{minutes}分{seconds}秒",
+    "minutes": "{minutes}分钟",
+    "seconds": "{seconds}秒",
+    "underMinute": "<1分钟",
+    "perHour": "{amount} / 小时",
+    "today": "今天 {time}",
+    "yesterday": "昨天 {time}"
+  },
+  "portfolio": {
+    "entitlement": "投资组合需要 AFM 不凡订阅。",
+    "limit": "所选内容会更新 {count} 个投资组合持仓。最多可选 {max} 个物品/服务器/品质分组。",
+    "signIn": "将交易添加到投资组合前，请先登录 AFM。",
+    "loadFailed": "加载投资组合持仓失败。",
+    "noServer": "部分交易无法对应到 AFM 服务器。",
+    "saveFailed": "无法将 {item} 保存到投资组合。",
+    "accountChanged": "你的 AFM 账号已变更。请登录后重试。",
+    "sessionExpired": "你的 AFM 登录已过期。将交易添加到投资组合前，请重新登录。",
+    "requestFailed": "上传到投资组合失败（{status}）：{details}"
+  }
+}

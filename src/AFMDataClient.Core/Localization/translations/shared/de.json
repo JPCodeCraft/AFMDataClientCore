@@ -1,0 +1,81 @@
+{
+  "listSeparator": ", ",
+  "actions": {
+    "cancel": "Abbrechen",
+    "clear": "Leeren",
+    "copy": "Kopieren",
+    "delete": "Löschen",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "Sprache",
+    "change": "Sprache ändern",
+    "noteTitle": "Die App ist jetzt auf {language}",
+    "noteText": "Lieber eine andere Sprache? Ändere sie unter {settings}."
+  },
+  "itemNames": {
+    "title": "Gegenstandsnamen",
+    "hint": "Gilt auch für Mobs und Zauber.",
+    "sameAsApp": "Wie die App"
+  },
+  "lootValue": {
+    "title": "Lootwert",
+    "blackMarket": "Schwarzmarkt-EMV",
+    "royal": "Royaler EMV",
+    "blackMarketHint": "Loot nutzt den Schwarzmarkt-EMV, wenn der Gegenstand einen hat, sonst den royalen EMV.",
+    "royalHint": "Loot nutzt den royalen EMV, also den Wert, den Truhen im Spiel anzeigen. Gegenstände ohne royalen EMV nutzen den Schwarzmarkt-EMV.",
+    "switchHint": "Beim Wechsel ändert sich auch Loot, den du seit diesem Update aufgehoben hast, samt Summen. Älterer Loot behält seinen Wert."
+  },
+  "server": {
+    "americas": "Amerika",
+    "asia": "Asien",
+    "europe": "Europa"
+  },
+  "quality": {
+    "normal": "Normal",
+    "good": "Gut",
+    "outstanding": "Hervorragend",
+    "excellent": "Exzellent",
+    "masterpiece": "Meisterwerk",
+    "unknown": "Unbekannt"
+  },
+  "place": {
+    "blackMarket": "Schwarzmarkt",
+    "dungeon": "Dungeon",
+    "staticDungeon": "Statischer Dungeon",
+    "corruptedDungeon": "Korrumpierter Dungeon",
+    "mistsDungeon": "Nebel-Dungeon",
+    "abyssalDepths": "Die Tiefen",
+    "ancientLands": "Uralte Lande",
+    "mists": "Nebel",
+    "hellgate": "Höllentor",
+    "expedition": "Expedition",
+    "arena": "Arena",
+    "island": "Insel",
+    "hideout": "Unterschlupf",
+    "unknown": "Unbekannte Karte",
+    "unknownPlace": "Unbekannt"
+  },
+  "time": {
+    "daysHours": "{days}d {hours}h",
+    "hoursMinutes": "{hours}h {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}s",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}s",
+    "underMinute": "<1m",
+    "perHour": "{amount} / h",
+    "today": "Heute {time}",
+    "yesterday": "Gestern {time}"
+  },
+  "portfolio": {
+    "entitlement": "Für das Portfolio brauchst du das AFM-Abo Meisterwerk.",
+    "limit": "Die Auswahl würde {count} Portfolio-Positionen ändern. Wähle höchstens {max} Gruppen aus Gegenstand, Server und Qualität.",
+    "signIn": "Melde dich bei AFM an, bevor du Trades zum Portfolio hinzufügst.",
+    "loadFailed": "Portfolio-Positionen konnten nicht geladen werden.",
+    "noServer": "Einige Trades ließen sich keinem AFM-Server zuordnen.",
+    "saveFailed": "{item} konnte nicht im Portfolio gespeichert werden.",
+    "accountChanged": "Dein AFM-Konto hat gewechselt. Melde dich an und versuch es noch einmal.",
+    "sessionExpired": "Deine AFM-Anmeldung ist abgelaufen. Melde dich neu an, bevor du Trades zum Portfolio hinzufügst.",
+    "requestFailed": "Portfolio-Upload fehlgeschlagen mit {status}: {details}"
+  }
+}

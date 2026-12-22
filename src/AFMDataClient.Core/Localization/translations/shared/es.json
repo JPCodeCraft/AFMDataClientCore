@@ -1,0 +1,81 @@
+{
+  "listSeparator": ", ",
+  "actions": {
+    "cancel": "Cancelar",
+    "clear": "Borrar",
+    "copy": "Copiar",
+    "delete": "Eliminar",
+    "ok": "Aceptar"
+  },
+  "language": {
+    "title": "Idioma",
+    "change": "Cambiar idioma",
+    "noteTitle": "La app ahora está en {language}",
+    "noteText": "¿Prefieres otro idioma? Cámbialo en {settings}."
+  },
+  "itemNames": {
+    "title": "Nombres de objetos",
+    "hint": "Los mobs y los hechizos también usan este idioma.",
+    "sameAsApp": "Igual que la app"
+  },
+  "lootValue": {
+    "title": "Valor del loot",
+    "blackMarket": "EMV del Mercado Negro",
+    "royal": "EMV real",
+    "blackMarketHint": "El loot usa el EMV del Mercado Negro si el objeto lo tiene; si no, el EMV real.",
+    "royalHint": "El loot usa el EMV real, el valor que muestran los cofres del juego. Los objetos que no lo tienen usan el EMV del Mercado Negro.",
+    "switchHint": "El cambio también actualiza el loot recogido desde esta actualización, totales incluidos. El loot más antiguo conserva su valor."
+  },
+  "server": {
+    "americas": "América",
+    "asia": "Asia",
+    "europe": "Europa"
+  },
+  "quality": {
+    "normal": "Normal",
+    "good": "Bueno",
+    "outstanding": "Notable",
+    "excellent": "Sobresaliente",
+    "masterpiece": "Obra maestra",
+    "unknown": "Desconocida"
+  },
+  "place": {
+    "blackMarket": "Mercado Negro",
+    "dungeon": "Mazmorra",
+    "staticDungeon": "Mazmorra estática",
+    "corruptedDungeon": "Mazmorra Corrupta",
+    "mistsDungeon": "Mazmorra de las Nieblas",
+    "abyssalDepths": "Profundidades Abisales",
+    "ancientLands": "Tierras Ancestrales",
+    "mists": "Nieblas",
+    "hellgate": "Hellgate",
+    "expedition": "Expedición",
+    "arena": "Arena",
+    "island": "Isla",
+    "hideout": "Escondite",
+    "unknown": "Mapa desconocido",
+    "unknownPlace": "Desconocido"
+  },
+  "time": {
+    "daysHours": "{days}d {hours}h",
+    "hoursMinutes": "{hours}h {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}s",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}s",
+    "underMinute": "<1m",
+    "perHour": "{amount} / h",
+    "today": "Hoy {time}",
+    "yesterday": "Ayer {time}"
+  },
+  "portfolio": {
+    "entitlement": "El Portfolio requiere la suscripción Obra maestra de AFM.",
+    "limit": "La selección cambiaría {count} posiciones del Portfolio. Selecciona como máximo {max} grupos de objeto/servidor/calidad.",
+    "signIn": "Inicia sesión en AFM antes de añadir operaciones al Portfolio.",
+    "loadFailed": "No se pudieron cargar las posiciones del Portfolio.",
+    "noServer": "No se pudo asociar alguna operación a un servidor de AFM.",
+    "saveFailed": "No se pudo guardar {item} en el Portfolio.",
+    "accountChanged": "Tu cuenta de AFM ha cambiado. Inicia sesión y vuelve a intentarlo.",
+    "sessionExpired": "Tu sesión de AFM ha caducado. Vuelve a iniciar sesión antes de añadir operaciones al Portfolio.",
+    "requestFailed": "La subida al Portfolio falló con {status}: {details}"
+  }
+}

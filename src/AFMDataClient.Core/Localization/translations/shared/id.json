@@ -1,0 +1,81 @@
+{
+  "listSeparator": ", ",
+  "actions": {
+    "cancel": "Batal",
+    "clear": "Hapus",
+    "copy": "Salin",
+    "delete": "Hapus",
+    "ok": "OK"
+  },
+  "language": {
+    "title": "Bahasa",
+    "change": "Ganti bahasa",
+    "noteTitle": "Aplikasi sekarang memakai {language}",
+    "noteText": "Mau bahasa lain? Ganti di {settings}."
+  },
+  "itemNames": {
+    "title": "Nama item",
+    "hint": "Mob dan skill juga memakai bahasa ini.",
+    "sameAsApp": "Sama dengan aplikasi"
+  },
+  "lootValue": {
+    "title": "Nilai loot",
+    "blackMarket": "EMV Pasar Gelap",
+    "royal": "EMV Royal",
+    "blackMarketHint": "Loot memakai EMV Pasar Gelap kalau item punya, kalau tidak EMV Royal.",
+    "royalHint": "Loot memakai EMV Royal, nilai yang ditampilkan peti dalam game. Item tanpa nilai itu memakai EMV Pasar Gelap.",
+    "switchHint": "Mengganti ini juga memperbarui loot yang diambil sejak update ini, termasuk totalnya. Nilai loot lama tetap sama."
+  },
+  "server": {
+    "americas": "Americas",
+    "asia": "Asia",
+    "europe": "Europe"
+  },
+  "quality": {
+    "normal": "Normal",
+    "good": "Bagus",
+    "outstanding": "Sangat Bagus",
+    "excellent": "Luar Biasa",
+    "masterpiece": "Mahakarya",
+    "unknown": "Tidak diketahui"
+  },
+  "place": {
+    "blackMarket": "Pasar Gelap",
+    "dungeon": "Dungeon",
+    "staticDungeon": "Dungeon statis",
+    "corruptedDungeon": "Dungeon Rusak",
+    "mistsDungeon": "Dungeon Kabut",
+    "abyssalDepths": "Jurang",
+    "ancientLands": "Dataran Kuno",
+    "mists": "Kabut",
+    "hellgate": "Gerbang Neraka",
+    "expedition": "Ekspedisi",
+    "arena": "Arena",
+    "island": "Pulau",
+    "hideout": "Persembunyian",
+    "unknown": "Peta tidak dikenal",
+    "unknownPlace": "Tidak diketahui"
+  },
+  "time": {
+    "daysHours": "{days}h {hours}j",
+    "hoursMinutes": "{hours}j {minutes}m",
+    "minutesSeconds": "{minutes}m {seconds}d",
+    "minutes": "{minutes}m",
+    "seconds": "{seconds}d",
+    "underMinute": "<1m",
+    "perHour": "{amount} / jam",
+    "today": "Hari ini {time}",
+    "yesterday": "Kemarin {time}"
+  },
+  "portfolio": {
+    "entitlement": "Portofolio membutuhkan langganan Mahakarya AFM.",
+    "limit": "Pilihan ini akan memperbarui {count} posisi Portofolio. Pilih paling banyak {max} kelompok item/server/kualitas.",
+    "signIn": "Masuk ke AFM dulu sebelum menambahkan transaksi ke Portofolio.",
+    "loadFailed": "Gagal memuat posisi portofolio.",
+    "noServer": "Beberapa transaksi tidak bisa dicocokkan dengan server AFM.",
+    "saveFailed": "Gagal menyimpan {item} ke Portofolio.",
+    "accountChanged": "Akun AFM kamu berubah. Masuk lagi, lalu ulangi.",
+    "sessionExpired": "Sesi AFM kamu sudah kedaluwarsa. Masuk lagi sebelum menambahkan transaksi ke Portofolio.",
+    "requestFailed": "Gagal mengunggah ke Portofolio dengan {status}: {details}"
+  }
+}
